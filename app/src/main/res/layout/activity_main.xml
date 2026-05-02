@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- APP TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Survival Level"
+            android:textSize="22sp"
+            android:textColor="#ffffff"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- ROW LABEL 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stress Level"
+            android:textColor="#aaaaff"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ROW 1: STRESS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnChill"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="😎 Chill"
+                android:layout_marginEnd="4dp"
+                android:foreground="?attr/selectableItemBackground"/>
+
+            <Button
+                android:id="@+id/btnStressed"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="😰 Stressed"
+                android:layout_marginEnd="4dp"
+                android:foreground="?attr/selectableItemBackground"/>
+
+            <Button
+                android:id="@+id/btnCrying"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="😭 Crying"
+                android:foreground="?attr/selectableItemBackground"/>
+
+        </LinearLayout>
+
+        <!-- ROW LABEL 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📚 Assignments"
+            android:textColor="#aaaaff"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ROW 2: ASSIGNMENTS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnDone"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="✅ Done"
+                android:layout_marginEnd="4dp"
+                android:foreground="?attr/selectableItemBackground"/>
+
+            <Button
+                android:id="@+id/btnHalfway"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔄 Halfway"
+                android:layout_marginEnd="4dp"
+                android:foreground="?attr/selectableItemBackground"/>
+
+            <Button
+                android:id="@+id/btnMissing"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="❌ Missing"
+                android:foreground="?attr/selectableItemBackground"/>
+
+        </LinearLayout>
+
+        <!-- ROW LABEL 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😴 Sleep"
+            android:textColor="#aaaaff"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ROW 3: SLEEP -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="32dp">
+
+            <Button
+                android:id="@+id/btn8hrs"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🌙 8 hrs"
+                android:layout_marginEnd="4dp"
+                android:foreground="?attr/selectableItemBackground"/>
+
+            <Button
+                android:id="@+id/btn4hrs"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="⏰ 4 hrs"
+                android:layout_marginEnd="4dp"
+                android:foreground="?attr/selectableItemBackground"/>
+
+            <Button
+                android:id="@+id/btnNoSleep"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="💀 No Sleep"
+                android:foreground="?attr/selectableItemBackground"/>
+
+        </LinearLayout>
+
+        <!-- CALCULATE BUTTON -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ CALCULATE MY SURVIVAL LEVEL"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:foreground="?attr/selectableItemBackground"/>
+
+        <!-- RESULT TEXT -->
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select one from each row, then calculate!"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- INSTRUCTIONS BUTTON -->
+        <Button
+            android:id="@+id/btnInstructions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ℹ️ How to Use"
+            android:foreground="?attr/selectableItemBackground"/>
+
+    </LinearLayout>
+</ScrollView>
